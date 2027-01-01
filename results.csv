@@ -25,6 +25,7 @@ attach_watch_band,GPT-6.3 Astra (high),21
 atv_shift_arm,GPT-6.3 Astra (high),36
 atv_shift_arm,Opus 5.6 (high),
 badge_over_head,Opus 5.6 (high),27
+bakery_bag,GPT-6.3 Astra (high),
 balance_ten_nails,Opus 5.6 (high),32
 ball_to_lower_shelf,GPT-6.3 Astra (high),14
 banana_plug,GPT-6.3 Astra (high),79
@@ -34,6 +35,7 @@ bar_on_arch,GPT-6.3 Astra (high),24
 bar_on_arch,Opus 5.6 (high),23
 bar_on_arch,Opus 5.6 (high),25
 barrier_belt_to_post,Opus 5.6 (high),21
+basket_handle_screw,GPT-6.3 Astra (high),
 basket_right,GPT-6.3 Astra (high),17
 basket_right,Opus 5.6 (high),11
 basket_right,Opus 5.6 (high),13
@@ -462,6 +464,7 @@ dispenser_cabinet_open,GPT-6.3 Astra (high),21
 dispenser_past_mug,GPT-6.3 Astra (high),18
 dispenser_past_mug,Opus 5.6 (high),13
 dispenser_past_mug,Opus 5.6 (high),14
+document_feeder,GPT-6.3 Astra (high),
 donut_on_red_plate,GPT-6.3 Astra (high),15
 donut_on_red_plate,Opus 5.6 (high),15
 donut_on_red_plate,Opus 5.6 (high),17
@@ -498,6 +501,7 @@ dryer_right_key,Opus 5.6 (high),12
 dryer_right_key,Opus 5.6 (high),14
 dryer_unplug,GPT-6.3 Astra (high),16
 dryer_unplug,Opus 5.6 (high),13
+drying_rack,GPT-6.3 Astra (high),
 dslr_eject,GPT-6.3 Astra (high),44
 dslr_eject,Opus 5.6 (high),
 duck_in_pot,GPT-6.3 Astra (high),21
@@ -679,6 +683,7 @@ green_jar_up,GPT-6.3 Astra (high),16
 green_knob_cupboard_open,GPT-6.3 Astra (high),33
 green_knob_cupboard_open,Opus 5.6 (high),22
 green_knob_cupboard_open,Opus 5.6 (high),24
+green_tip_transfer,GPT-6.3 Astra (high),
 green_tipper_bed,Opus 5.6 (high),19
 grey_chair_under_table,GPT-6.3 Astra (high),14
 grey_chair_under_table,Opus 5.6 (high),20
@@ -980,6 +985,7 @@ oil_bottle_on_plate,Opus 5.6 (high),22
 oil_valve_closed,GPT-6.3 Astra (high),82
 oil_valve_closed,Opus 5.6 (high),
 one_washer_out,Opus 5.6 (high),38
+open_coffee_filter,GPT-6.3 Astra (high),
 optic_rail_seat,GPT-6.3 Astra (high),42
 optic_rail_seat,Opus 5.6 (high),14
 orange_cup_on_tree,GPT-6.3 Astra (high),57
@@ -1130,6 +1136,7 @@ processor_bowl,GPT-6.3 Astra (high),57
 processor_together,GPT-6.3 Astra (high),
 processor_together,Opus 5.6 (high),
 pry_aaa,GPT-6.3 Astra (high),32
+pull_wipe,GPT-6.3 Astra (high),
 pump_bottle_into_dish_rack,GPT-6.3 Astra (high),21
 pump_bottle_out,GPT-6.3 Astra (high),30
 pump_bottle_out,Opus 5.6 (high),23
@@ -1182,6 +1189,7 @@ red_pad_rail,Opus 5.6 (high),60
 red_pen_out_drawer,GPT-6.3 Astra (high),16
 red_pen_out_drawer,Opus 5.6 (high),14
 red_pen_out_drawer,Opus 5.6 (high),26
+red_table_leg,GPT-6.3 Astra (high),
 red_upper_thread,Opus 5.6 (high),17
 regrip_red_peg,GPT-6.3 Astra (high),29
 regrip_red_peg,Opus 5.6 (high),24
@@ -1384,6 +1392,7 @@ stain_spray_past_hanger,Opus 5.6 (high),
 stand_bottle,GPT-6.3 Astra (high),32
 stand_bottle,Opus 5.6 (high),25
 stand_bottle,Opus 5.6 (high),29
+stand_chopsticks,GPT-6.3 Astra (high),
 stapler_down,GPT-6.3 Astra (high),22
 stapler_down,Opus 5.6 (high),10
 stapler_down,Opus 5.6 (high),13
@@ -1454,6 +1463,7 @@ swabs_in_drawer,Opus 5.6 (high),18
 sweep_foam,GPT-6.3 Astra (high),99
 sweep_foam,Opus 5.6 (high),32
 sweep_foam,Opus 5.6 (high),51
+sweet_jar,GPT-6.3 Astra (high),
 table_card,GPT-6.3 Astra (high),17
 table_card,GPT-6.3 Astra (high),26
 table_card,Opus 5.6 (high),11
@@ -1659,6 +1669,7 @@ water_filter,Opus 5.6 (high),
 water_in_robe,Opus 5.6 (high),28
 weight_on_cooker,GPT-6.3 Astra (high),56
 weight_on_cooker,Opus 5.6 (high),36
+wheel_strap,GPT-6.3 Astra (high),
 white_bottle_in_wooden_tray,GPT-6.3 Astra (high),24
 white_bottle_in_wooden_tray,Opus 5.6 (high),19
 white_bottle_in_wooden_tray,Opus 5.6 (high),20

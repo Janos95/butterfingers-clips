@@ -16923,6 +16923,36 @@
    22
   ]
  },
+ "pens_in_pouch": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    0.096,
+    -0.448,
+    0.165
+   ],
+   "target": [
+    -0.055,
+    0.039,
+    0.017
+   ],
+   "fov": 43,
+   "source": "view 1"
+  },
+  "speed": 2.60368,
+  "start": 0.0,
+  "end": 16.49,
+  "bytes": 334911,
+  "crf": 19,
+  "box": [
+   60,
+   40,
+   150,
+   85
+  ]
+ },
  "pepper_aside_drawer_shut": {
   "duration": 6.291667,
   "fps": 24,

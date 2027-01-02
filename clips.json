@@ -6088,6 +6088,36 @@
    38
   ]
  },
+ "crayon_bag": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    -0.18,
+    0.09,
+    0.39
+   ],
+   "target": [
+    -0.018,
+    0.416,
+    0.05
+   ],
+   "fov": 54,
+   "source": "view 0"
+  },
+  "speed": 2.18684,
+  "start": 0.0,
+  "end": 13.85,
+  "bytes": 220097,
+  "crf": 19,
+  "box": [
+   92,
+   18,
+   165,
+   150
+  ]
+ },
  "cream_organizer_out": {
   "duration": 5.5,
   "fps": 24,

@@ -322,6 +322,36 @@
    59
   ]
  },
+ "assemble_fire_engine": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    -0.41,
+    -0.5,
+    0.53
+   ],
+   "target": [
+    0.01,
+    -0.02,
+    0.025
+   ],
+   "fov": 43,
+   "source": "view 0"
+  },
+  "speed": 5.80105,
+  "start": 0.0,
+  "end": 36.74,
+  "bytes": 403903,
+  "crf": 19,
+  "box": [
+   98,
+   61,
+   104,
+   67
+  ]
+ },
  "attach_watch_band": {
   "duration": 6.416667,
   "fps": 24,
@@ -1209,6 +1239,36 @@
    120
   ]
  },
+ "binder_rings": {
+  "duration": 6.416666666666667,
+  "fps": 24,
+  "still": 3.4583,
+  "camera": {
+   "eye": [
+    0.39,
+    -0.06,
+    0.73
+   ],
+   "target": [
+    0,
+    0,
+    0.065
+   ],
+   "fov": 46,
+   "source": "view 0"
+  },
+  "speed": 1.85391,
+  "start": 0.0,
+  "end": 10.66,
+  "bytes": 229543,
+  "crf": 19,
+  "box": [
+   42,
+   32,
+   238,
+   148
+  ]
+ },
  "binding_comb": {
   "duration": 4.958333,
   "fps": 24,
@@ -1496,6 +1556,36 @@
    93
   ]
  },
+ "block_house": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    0.08,
+    -0.52,
+    0.55
+   ],
+   "target": [
+    0.045,
+    0.265,
+    0.08
+   ],
+   "fov": 49,
+   "source": "view 0"
+  },
+  "speed": 9.52737,
+  "start": 0.0,
+  "end": 60.34,
+  "bytes": 258292,
+  "crf": 19,
+  "box": [
+   46,
+   45,
+   95,
+   80
+  ]
+ },
  "block_in_case": {
   "duration": 6.416667,
   "fps": 24,
@@ -1754,6 +1844,36 @@
    35,
    104,
    66
+  ]
+ },
+ "blue_case_open": {
+  "duration": 3.9166666666666665,
+  "fps": 24,
+  "still": 1.9583,
+  "camera": {
+   "eye": [
+    0.22,
+    0.06,
+    0.29
+   ],
+   "target": [
+    0,
+    0.4,
+    0.03
+   ],
+   "fov": 45,
+   "source": "view 0"
+  },
+  "speed": 2.01538,
+  "start": 0.0,
+  "end": 6.55,
+  "bytes": 133587,
+  "crf": 19,
+  "box": [
+   73,
+   47,
+   116,
+   97
   ]
  },
  "blue_cup_beside_bowl": {
@@ -3604,6 +3724,36 @@
    73
   ]
  },
+ "bumper_sensors": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    0.01,
+    -0.32,
+    0.67
+   ],
+   "target": [
+    0,
+    0.05,
+    0
+   ],
+   "fov": 62,
+   "source": "view 0"
+  },
+  "speed": 3.56368,
+  "start": 0.0,
+  "end": 22.57,
+  "bytes": 272904,
+  "crf": 19,
+  "box": [
+   10,
+   75,
+   153,
+   55
+  ]
+ },
  "bun_out_of_fridge": {
   "duration": 5.916667,
   "fps": 24,
@@ -4549,6 +4699,36 @@
    29
   ]
  },
+ "change_flowers": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    0.32,
+    -0.39,
+    0.63
+   ],
+   "target": [
+    0,
+    0.415,
+    0.126
+   ],
+   "fov": 50,
+   "source": "view 0"
+  },
+  "speed": 3.15316,
+  "start": 0.0,
+  "end": 19.97,
+  "bytes": 241377,
+  "crf": 19,
+  "box": [
+   60,
+   10,
+   200,
+   165
+  ]
+ },
  "charger_in_vacuum": {
   "duration": 5.75,
   "fps": 24,
@@ -4577,6 +4757,36 @@
    41,
    16,
    19
+  ]
+ },
+ "checked_tablecloth": {
+  "duration": 3.0,
+  "fps": 24,
+  "still": 1.4167,
+  "camera": {
+   "eye": [
+    0.04,
+    -0.64,
+    1.05
+   ],
+   "target": [
+    0,
+    0,
+    0.01
+   ],
+   "fov": 49,
+   "source": "view 0"
+  },
+  "speed": 1.98,
+  "start": 0.0,
+  "end": 4.62,
+  "bytes": 144839,
+  "crf": 19,
+  "box": [
+   56,
+   14,
+   198,
+   165
   ]
  },
  "chess_back_row": {
@@ -6361,6 +6571,36 @@
   ],
   "gamma": 1.16
  },
+ "cup_sleeve": {
+  "duration": 3.9166666666666665,
+  "fps": 24,
+  "still": 1.9583,
+  "camera": {
+   "eye": [
+    0.12,
+    -0.36,
+    0.32
+   ],
+   "target": [
+    0.01,
+    0.02,
+    0.048
+   ],
+   "fov": 39,
+   "source": "view 0"
+  },
+  "speed": 2.01538,
+  "start": 0.0,
+  "end": 6.55,
+  "bytes": 93493,
+  "crf": 19,
+  "box": [
+   80,
+   0,
+   140,
+   142
+  ]
+ },
  "cup_slide": {
   "duration": 5.541667,
   "fps": 24,
@@ -7449,6 +7689,36 @@
    62
   ]
  },
+ "drawstring_bag": {
+  "duration": 3.0,
+  "fps": 24,
+  "still": 1.4167,
+  "camera": {
+   "eye": [
+    0.16,
+    -0.87,
+    0.76
+   ],
+   "target": [
+    0,
+    -0.045,
+    0.22
+   ],
+   "fov": 48,
+   "source": "view 0"
+  },
+  "speed": 1.61571,
+  "start": 0.0,
+  "end": 3.77,
+  "bytes": 121001,
+  "crf": 19,
+  "box": [
+   95,
+   65,
+   135,
+   90
+  ]
+ },
  "dresser_open": {
   "duration": 5.5,
   "fps": 24,
@@ -7703,6 +7973,36 @@
    51,
    98,
    129
+  ]
+ },
+ "dryer_in_bag": {
+  "duration": 3.0416666666666665,
+  "fps": 24,
+  "still": 1.4167,
+  "camera": {
+   "eye": [
+    0.02,
+    -0.32,
+    0.75
+   ],
+   "target": [
+    0.025,
+    0.142,
+    0.035
+   ],
+   "fov": 50,
+   "source": "view 0"
+  },
+  "speed": 2.12632,
+  "start": 0.0,
+  "end": 5.05,
+  "bytes": 183176,
+  "crf": 19,
+  "box": [
+   83,
+   5,
+   175,
+   172
   ]
  },
  "dryer_in_drawer": {
@@ -8587,6 +8887,36 @@
    102
   ]
  },
+ "fill_cake_stand": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    0.42,
+    -0.43,
+    0.63
+   ],
+   "target": [
+    0,
+    0.346,
+    0.108
+   ],
+   "fov": 42,
+   "source": "view 0"
+  },
+  "speed": 8.18526,
+  "start": 0.0,
+  "end": 51.84,
+  "bytes": 375723,
+  "crf": 19,
+  "box": [
+   58,
+   50,
+   180,
+   130
+  ]
+ },
  "filter_holder_in": {
   "duration": 7.083333,
   "fps": 24,
@@ -8745,6 +9075,36 @@
    52,
    28,
    38
+  ]
+ },
+ "fit_phone_case": {
+  "duration": 5.916666666666667,
+  "fps": 24,
+  "still": 3.1667,
+  "camera": {
+   "eye": [
+    0.05,
+    -0.19,
+    0.45
+   ],
+   "target": [
+    0.01,
+    0.16,
+    0.015
+   ],
+   "fov": 39,
+   "source": "view 0"
+  },
+  "speed": 1.8781,
+  "start": 0.0,
+  "end": 9.86,
+  "bytes": 221132,
+  "crf": 19,
+  "box": [
+   72,
+   100,
+   135,
+   80
   ]
  },
  "fit_rail_ends": {
@@ -9035,6 +9395,66 @@
    81
   ]
  },
+ "folder_clip": {
+  "duration": 4.0,
+  "fps": 24,
+  "still": 2.0,
+  "camera": {
+   "eye": [
+    0.13,
+    -0.49,
+    0.68
+   ],
+   "target": [
+    0,
+    0.008,
+    0.01
+   ],
+   "fov": 43,
+   "source": "view 0"
+  },
+  "speed": 2.004,
+  "start": 0.0,
+  "end": 6.68,
+  "bytes": 95535,
+  "crf": 19,
+  "box": [
+   50,
+   5,
+   205,
+   175
+  ]
+ },
+ "folder_fastener": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    0.115,
+    -0.34,
+    0.46
+   ],
+   "target": [
+    -0.067,
+    0,
+    0.02
+   ],
+   "fov": 37,
+   "source": "view 0"
+  },
+  "speed": 2.68421,
+  "start": 0.0,
+  "end": 17.0,
+  "bytes": 263065,
+  "crf": 19,
+  "box": [
+   103,
+   60,
+   130,
+   110
+  ]
+ },
  "folder_pick": {
   "duration": 5.5,
   "fps": 24,
@@ -9287,6 +9707,36 @@
    98,
    33,
    34
+  ]
+ },
+ "four_lid_clips": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    0.09,
+    -0.56,
+    0.58
+   ],
+   "target": [
+    0,
+    0.06,
+    0.07
+   ],
+   "fov": 44,
+   "source": "view 0"
+  },
+  "speed": 4.03421,
+  "start": 0.0,
+  "end": 25.55,
+  "bytes": 425152,
+  "crf": 19,
+  "box": [
+   120,
+   97,
+   112,
+   83
   ]
  },
  "fox_mug_across": {
@@ -10278,6 +10728,36 @@
    31
   ]
  },
+ "green_bridge": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    0.5,
+    -0.575,
+    0.4
+   ],
+   "target": [
+    0.524,
+    -0.046,
+    0.03
+   ],
+   "fov": 52,
+   "source": "view 0"
+  },
+  "speed": 2.79,
+  "start": 0.0,
+  "end": 17.67,
+  "bytes": 194686,
+  "crf": 19,
+  "box": [
+   72,
+   60,
+   155,
+   120
+  ]
+ },
  "green_cup_off_tray": {
   "duration": 5.458333,
   "fps": 24,
@@ -10942,6 +11422,36 @@
    59,
    71,
    71
+  ]
+ },
+ "hang_bauble": {
+  "duration": 6.041666666666667,
+  "fps": 24,
+  "still": 3.2083,
+  "camera": {
+   "eye": [
+    0.32,
+    -0.22,
+    0.58
+   ],
+   "target": [
+    0.03,
+    0.45,
+    0.085
+   ],
+   "fov": 43,
+   "source": "view 0"
+  },
+  "speed": 1.87535,
+  "start": 0.0,
+  "end": 10.08,
+  "bytes": 169056,
+  "crf": 19,
+  "box": [
+   110,
+   45,
+   168,
+   135
   ]
  },
  "hanger_along_rail": {
@@ -11712,6 +12222,36 @@
    53,
    163,
    107
+  ]
+ },
+ "jacket_on_hanger": {
+  "duration": 3.0,
+  "fps": 24,
+  "still": 1.4167,
+  "camera": {
+   "eye": [
+    0,
+    -0.54,
+    0.97
+   ],
+   "target": [
+    0,
+    0.01,
+    0
+   ],
+   "fov": 59,
+   "source": "view 0"
+  },
+  "speed": 1.15714,
+  "start": 0.0,
+  "end": 2.7,
+  "bytes": 114688,
+  "crf": 19,
+  "box": [
+   32,
+   40,
+   256,
+   140
   ]
  },
  "jar_in_spice_rack": {
@@ -13314,6 +13854,36 @@
    66
   ]
  },
+ "load_washer": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    0.55,
+    -1.05,
+    0.7
+   ],
+   "target": [
+    0.06,
+    0.06,
+    0.01
+   ],
+   "fov": 55,
+   "source": "view 0"
+  },
+  "speed": 5.66526,
+  "start": 0.0,
+  "end": 35.88,
+  "bytes": 330249,
+  "crf": 19,
+  "box": [
+   105,
+   5,
+   165,
+   175
+  ]
+ },
  "lock_filter_holder": {
   "duration": 6.208333,
   "fps": 24,
@@ -13342,6 +13912,36 @@
    82,
    127,
    47
+  ]
+ },
+ "long_sleeves": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    0,
+    -0.56,
+    0.86
+   ],
+   "target": [
+    0,
+    0,
+    0.02
+   ],
+   "fov": 55,
+   "source": "view 0"
+  },
+  "speed": 3.52737,
+  "start": 0.0,
+  "end": 22.34,
+  "bytes": 288832,
+  "crf": 19,
+  "box": [
+   110,
+   43,
+   104,
+   105
   ]
  },
  "loop_umbrella_on_stand": {
@@ -15486,6 +16086,36 @@
    12
   ]
  },
+ "oxygen_regulator": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    -0.07,
+    -0.73,
+    0.525
+   ],
+   "target": [
+    0.023,
+    -0.045,
+    0.105
+   ],
+   "fov": 38,
+   "source": "view 0"
+  },
+  "speed": 4.75737,
+  "start": 0.0,
+  "end": 30.13,
+  "bytes": 250638,
+  "crf": 19,
+  "box": [
+   112,
+   0,
+   65,
+   142
+  ]
+ },
  "pack_six_bottles": {
   "duration": 7.083333,
   "fps": 24,
@@ -17488,6 +18118,36 @@
    126
   ]
  },
+ "pry_frame_tab": {
+  "duration": 6.958333333333333,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    0.035,
+    -0.37,
+    0.53
+   ],
+   "target": [
+    0,
+    0,
+    0.016
+   ],
+   "fov": 39,
+   "source": "view 0"
+  },
+  "speed": 1.84212,
+  "start": 0.0,
+  "end": 11.59,
+  "bytes": 213732,
+  "crf": 19,
+  "box": [
+   60,
+   75,
+   190,
+   105
+  ]
+ },
  "pull_wipe": {
   "duration": 6.166666666666667,
   "fps": 24,
@@ -19265,6 +19925,36 @@
    16
   ]
  },
+ "saw_shoe": {
+  "duration": 6.25,
+  "fps": 24,
+  "still": 3.3333,
+  "camera": {
+   "eye": [
+    -0.255,
+    -0.39,
+    0.385
+   ],
+   "target": [
+    0.012,
+    0.043,
+    0.05
+   ],
+   "fov": 44,
+   "source": "view 0"
+  },
+  "speed": 1.86806,
+  "start": 0.0,
+  "end": 10.43,
+  "bytes": 199045,
+  "crf": 19,
+  "box": [
+   132,
+   62,
+   90,
+   75
+  ]
+ },
  "scale_cover_and_turn": {
   "duration": 7.083333,
   "fps": 24,
@@ -19647,6 +20337,36 @@
    25,
    89,
    66
+  ]
+ },
+ "seat_keyboard": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    0.15,
+    -0.456,
+    0.71
+   ],
+   "target": [
+    0,
+    -0.022,
+    0.155
+   ],
+   "fov": 45,
+   "source": "view 0"
+  },
+  "speed": 2.47737,
+  "start": 0.0,
+  "end": 15.69,
+  "bytes": 334873,
+  "crf": 19,
+  "box": [
+   48,
+   5,
+   222,
+   170
   ]
  },
  "seat_lilac_buds": {
@@ -22250,6 +22970,36 @@
    81
   ]
  },
+ "stopper_vials": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    -0.25,
+    0.315,
+    0.47
+   ],
+   "target": [
+    0,
+    -0.036,
+    0.033
+   ],
+   "fov": 43,
+   "source": "view 0"
+  },
+  "speed": 5.08421,
+  "start": 0.0,
+  "end": 32.2,
+  "bytes": 259026,
+  "crf": 19,
+  "box": [
+   22,
+   50,
+   192,
+   128
+  ]
+ },
  "store_room_key": {
   "duration": 6.208333,
   "fps": 24,
@@ -22844,6 +23594,36 @@
    86
   ]
  },
+ "tablet_holder": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    0.34,
+    -0.47,
+    0.32
+   ],
+   "target": [
+    0,
+    0.04,
+    0.076
+   ],
+   "fov": 38,
+   "source": "view 0"
+  },
+  "speed": 2.33684,
+  "start": 0.0,
+  "end": 14.8,
+  "bytes": 208840,
+  "crf": 19,
+  "box": [
+   140,
+   110,
+   105,
+   70
+  ]
+ },
  "tank_behind_machine": {
   "duration": 6.291667,
   "fps": 24,
@@ -23148,6 +23928,36 @@
    67
   ]
  },
+ "tea_packet_out": {
+  "duration": 5.875,
+  "fps": 24,
+  "still": 3.125,
+  "camera": {
+   "eye": [
+    -0.12,
+    -0.42,
+    0.46
+   ],
+   "target": [
+    0,
+    0.03,
+    0.05
+   ],
+   "fov": 43,
+   "source": "view 0"
+  },
+  "speed": 1.87968,
+  "start": 0.0,
+  "end": 9.79,
+  "bytes": 231599,
+  "crf": 19,
+  "box": [
+   75,
+   60,
+   182,
+   100
+  ]
+ },
  "teal_stapler_page": {
   "duration": 5.25,
   "fps": 24,
@@ -23304,6 +24114,36 @@
    35
   ]
  },
+ "three_card_piles": {
+  "duration": 4.041666666666667,
+  "fps": 24,
+  "still": 2.0417,
+  "camera": {
+   "eye": [
+    -0.34,
+    -0.21,
+    0.29
+   ],
+   "target": [
+    -0.012,
+    -0.052,
+    0.024
+   ],
+   "fov": 44,
+   "source": "view 0"
+  },
+  "speed": 2.0,
+  "start": 0.0,
+  "end": 6.75,
+  "bytes": 156984,
+  "crf": 19,
+  "box": [
+   100,
+   62,
+   112,
+   118
+  ]
+ },
  "three_cotters": {
   "duration": 7.083333,
   "fps": 24,
@@ -23362,6 +24202,36 @@
    81,
    50,
    60
+  ]
+ },
+ "throttle_cable": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    -0.08,
+    -0.21,
+    0.77
+   ],
+   "target": [
+    -0.03,
+    0.235,
+    0.09
+   ],
+   "fov": 44,
+   "source": "view 0"
+  },
+  "speed": 2.1,
+  "start": 0.0,
+  "end": 13.3,
+  "bytes": 266518,
+  "crf": 19,
+  "box": [
+   120,
+   38,
+   150,
+   142
   ]
  },
  "throw_to_armrest": {
@@ -24675,6 +25545,36 @@
    18
   ]
  },
+ "turn_desk_calendar": {
+  "duration": 3.0,
+  "fps": 24,
+  "still": 1.4167,
+  "camera": {
+   "eye": [
+    0.23,
+    -0.27,
+    0.36
+   ],
+   "target": [
+    0,
+    0.32,
+    0.13
+   ],
+   "fov": 38,
+   "source": "view 0"
+  },
+  "speed": 1.71,
+  "start": 0.0,
+  "end": 3.99,
+  "bytes": 85815,
+  "crf": 19,
+  "box": [
+   87,
+   0,
+   150,
+   180
+  ]
+ },
  "turn_onto_ten": {
   "duration": 6.291667,
   "fps": 24,
@@ -24736,6 +25636,36 @@
    120
   ],
   "gamma": 0.85
+ },
+ "tweezers_in_roll": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    -0.06,
+    -0.34,
+    0.52
+   ],
+   "target": [
+    -0.025,
+    0.025,
+    0.0
+   ],
+   "fov": 39,
+   "source": "view 0"
+  },
+  "speed": 1.88368,
+  "start": 0.0,
+  "end": 11.93,
+  "bytes": 270401,
+  "crf": 19,
+  "box": [
+   126,
+   12,
+   194,
+   125
+  ]
  },
  "twin_archway": {
   "duration": 7.083333,
@@ -24947,6 +25877,66 @@
    156
   ]
  },
+ "unfold_black_chair": {
+  "duration": 6.958333333333333,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    0.93,
+    -1.43,
+    0.78
+   ],
+   "target": [
+    0.1,
+    0,
+    0.01
+   ],
+   "fov": 43,
+   "source": "view 0"
+  },
+  "speed": 1.84053,
+  "start": 0.0,
+  "end": 11.58,
+  "bytes": 187932,
+  "crf": 19,
+  "box": [
+   87,
+   3,
+   135,
+   172
+  ]
+ },
+ "unload_washer": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    -0.58,
+    -1.4,
+    0.47
+   ],
+   "target": [
+    -0.11,
+    -0.08,
+    -0.09
+   ],
+   "fov": 53,
+   "source": "view 0"
+  },
+  "speed": 2.03211,
+  "start": 0.0,
+  "end": 12.87,
+  "bytes": 271605,
+  "crf": 19,
+  "box": [
+   70,
+   5,
+   220,
+   175
+  ]
+ },
  "usb_plug_in_hub": {
   "duration": 5.0,
   "fps": 24,
@@ -25035,6 +26025,36 @@
    0,
    135,
    180
+  ]
+ },
+ "valve_springs": {
+  "duration": 7.0,
+  "fps": 24,
+  "still": 3.7917,
+  "camera": {
+   "eye": [
+    -0.26,
+    -0.42,
+    0.36
+   ],
+   "target": [
+    -0.04,
+    -0.015,
+    0.07
+   ],
+   "fov": 43,
+   "source": "view 0"
+  },
+  "speed": 3.40737,
+  "start": 0.0,
+  "end": 21.58,
+  "bytes": 215200,
+  "crf": 19,
+  "box": [
+   142,
+   22,
+   118,
+   120
   ]
  },
  "vanity_large_drawer_close": {
